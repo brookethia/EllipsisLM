@@ -1,6 +1,6 @@
 {
   "name": "ellipsis-lm",
-  "version": "1.2.4-brk12",
+  "version": "1.2.4-brk13",
   "description": "EllipsisLM — AI-powered roleplay, self-hosted desktop edition.",
   "author": "EllipsisLM",
   "main": "electron/main.js",
